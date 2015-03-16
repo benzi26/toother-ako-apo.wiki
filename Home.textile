@@ -6,9 +6,10 @@
 </head> <body bgcolor="black" >
 <table width="90%" border="5" align="center">
 
-<tr align="center"  bgcolor="#ffffff">
+<tr align="center" bgcolor="#ffffff">
 <td height="99"><h1>OPENIT</h1></td>
-</tr>white">
+</tr>
+<tr align="center" bgcolor="#ffffff"> 
 <td height="36">
 
 <a href="index.html">Home</a>
