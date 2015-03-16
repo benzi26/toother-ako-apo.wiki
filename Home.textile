@@ -4,13 +4,13 @@
 <head>
 
 </head> <body bgcolor="black" >
-<table width="90%" border="5" align="center">
+<table width="100%" border="5" align="center">
 
 <tr align="center" bgcolor="#ffffff">
-<td height="99"><h1>OPENIT</h1></td>
+<td height="20%"><h1>OPENIT</h1></td>
 </tr>
 <tr align="center" bgcolor="#ffffff"> 
-<td height="36">
+<td height="20%">
 
 <a href="index.html">Home</a>
 
@@ -20,7 +20,7 @@
 </td>
 </tr>
 <tr>
-<td width="50%" height="387"  bgcolor="#ffffff"><p>&nbsp;</p>
+<td width="50%" height="40%"  bgcolor="#ffffff"><p>&nbsp;</p>
 <p><font size="5">BENZI</font></p></td>
 <td width="50%"  bgcolor="#ffffff"><p>&nbsp;</p>
 <p><font size="5">BENZI</font></p></td>
